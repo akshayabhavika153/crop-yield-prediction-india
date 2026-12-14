@@ -174,7 +174,7 @@ tests/                 20 tests; 3 also check the real dataset when it's present
 
 ## Paper
 
-> Deepika K, G Samaira, Akula Sreeram, B. Akshaya Bhavika, Reyyi Kusum.
+> Deepika K, G Samaira, B. Akshaya Bhavika, Reyyi Kusum.
 > *Predicting Annual Crop Yields in India's States: Leveraging XGBoost Techniques for a Web-Based Machine Learning Model.*
 > International Journal for Research Trends and Innovation (IJRTI), March 2025.
 > Department of Computer Science & Engineering, Parul University. Mentors: Dr. Vaibhav Gandhi, Dr. Swati Sharma.
