@@ -1,0 +1,10 @@
+# the dataset is downloaded separately (see data/README.md)
+data/*.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+myenv/
+.env
+.pytest_cache/
+.DS_Store
